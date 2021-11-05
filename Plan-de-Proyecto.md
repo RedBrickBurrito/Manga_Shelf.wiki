@@ -1,6 +1,6 @@
 ### Entregables
-> * User stories
-> * Casos de prueba
+> * Historias de Uso
+> * Casos de Pruba
 
 
 ### Hitos
