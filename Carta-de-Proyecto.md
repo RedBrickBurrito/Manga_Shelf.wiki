@@ -1,8 +1,8 @@
 ### Alcance
-> El alcance de este proyecto es poder ver las reseñas de los mangas que se vayan publicando, el usuario puede publicar sus propias reseñas y de igual manera podra tener una lista de las que quiera leer.
+> Aplicación web que permite ver reseñas de mangas que se han publicado, donde el usuario puede publicar sus propias reseñas y de igual manera tener una lista de mangas que quiera leer a futuro.
 
 ### Problema a solucionar
-> Abarca la necesidad de cubrir un nicho el cual es tener un sitio web para subir reseñas y descubrir nuevos titulos.
+> Cubre un nicho distinto, el cual es tener un sitio web para subir reseñas y descubrir nuevos titulos.
 
 ### Fechas del proyecto
 > **Inicio:** 04/11/2021 \
