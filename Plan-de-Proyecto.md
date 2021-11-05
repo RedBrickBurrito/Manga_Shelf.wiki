@@ -13,8 +13,8 @@
 
 
 ### Roles de los integrantes
-* **Project manager** Eduardo Almanza
-* **Tech lead** Cesar Martinez
-* **Frontend developer** Priscila Ruiz
-* **Full-stack developer** Javier Sosa
+* **Team Lead** Eduardo Almanza
+* **Tech Lead** Cesar Martinez
+* **Front-End Developer** Priscila Ruiz
+* **Full-Stack Developer** Javier Sosa
 * **Tester** Alejandro Quintana
