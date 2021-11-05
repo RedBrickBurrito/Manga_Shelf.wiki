@@ -10,7 +10,7 @@
 * Cuarto user story (Agregar a la lista): 26/10/2021
 
 ### Diagrama de Gantt
-
+![Alt text](https://i.imgur.com/f2ct07Z.jpg "Diagrama Gantt")
 
 ### Roles de los integrantes
 * **Team Lead** Eduardo Almanza
