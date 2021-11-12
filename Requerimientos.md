@@ -1,11 +1,15 @@
-### Casos de Uso
-> * Login
-> * Ver Reseñas
-> * Publicar Reseña
-> * Agregar a lista para leer
+### Login
+> * Descripción
+> * Wireframe
 
-### Wireframes (baja fidelidad)
-> * Login
-> * Ver Reseñas
-> * Publicar Reseña
-> * Agregar a lista para leer
+### Ver reseñas
+> * Descripción
+> * Wireframe
+
+### Publicar reseña
+> * Descripción
+> * Wireframe
+
+### Agregar a lista para leer
+> * Descripción
+> * Wireframe
