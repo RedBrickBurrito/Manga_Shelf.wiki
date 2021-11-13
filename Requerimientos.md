@@ -32,9 +32,11 @@
 
 #### Criterios de aceptación
 
-> * Dado un usuario ingresado con credenciales válidas, cuando el usuario navegue a la página para crear o editar una reseña, el usuario debe poder empezar a escribir o editar una reseña.
+> * Dado un usuario ingresado con credenciales válidas, cuando el usuario navegue a la página para crear una reseña, el usuario debe poder empezar a escribir una reseña.
 
 > * Dado un usuario ingresado con credenciales válidas, cuando el usuario termine de escribir una reseña y haga click en el botón para publicarla, la reseña debe actualizarse a un estado público para que otros usuarios la puedan ver.
+
+[Wireframe Publicar reseña](https://drive.google.com/file/d/1rvpR_MAGZVI2EtMDQy1HkWkJUUAfNovl/view?usp=sharing)
 
 ### Agregar a lista para leer
 #### Descripción
