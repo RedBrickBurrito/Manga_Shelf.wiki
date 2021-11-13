@@ -46,3 +46,5 @@
 
 > * Dado un usuario ingresado con credenciales validas, cuando el usuarioa agregue un manga a su lista, esta podra ser accesada con unn click en el icono y se desplegara un modal con los nombres de los mangas que el usuario agrego.
 
+[Wireframe Agregar a lista](https://drive.google.com/file/d/1axZzxPz9x853-a3CEMxX_8lbutX3TtYS/view?usp=sharing)
+
