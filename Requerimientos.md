@@ -38,7 +38,7 @@
 
 [Wireframe Publicar reseña](https://drive.google.com/file/d/1rvpR_MAGZVI2EtMDQy1HkWkJUUAfNovl/view?usp=sharing)
 
-## Agregar a lista para leer
+## Agregar a lista
 #### Descripción
 
 > Como usuario, quiero agregar mangas desde la pagina principal, y deseo poder ver las mangas que he agregado.
